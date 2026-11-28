@@ -5,15 +5,15 @@ jobs:
     uses: ./.github/workflows/main.yml
     secrets: inherit
     with:
-      board: '["corneish_zen_v2_left","corneish_zen_v2_right"]'
+      board: '["corneish_zen_left@2.0.0//zmk","corneish_zen_right@2.0.0//zmk"]'
       shield: '["default"]'
       alphas: '["Colemak"]'
       nav: '["vi"]'
       layers: '["default"]'
       mapping: '["default"]'
       custom_config: '["default"]'
-      kconfig: '["default"]'
-      branches: '["default"]'
+      kconfig: '["CONFIG_ZMK_DISPLAY_HIDE_MOMENTARY_LAYERS=y\nCONFIG_CUSTOM_WIDGET_LAYER_STATUS_HIDE_HEADING=y\nCONFIG_CUSTOM_WIDGET_LOGO_IMAGE_MIRYOKU=y\nCONFIG_IL0323_INVERT=y"]'
+      branches: '["SethMilliken/zmk/zen-display-patches"]'
       modules: '["default"]'
       extra: '["default"]'
       tap: '["default"]'
